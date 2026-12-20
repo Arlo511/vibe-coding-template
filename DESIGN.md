@@ -32,6 +32,20 @@
 
 - **land-book.com** — 真免费的设计参考站。改版前先去逛，截 2-3 张喜欢的图发给 Agent，说清「借排版」还是「借风格」，比口头描述准十倍。
 
+## 风格库：huashu-design（选风格不用再口头描述）
+
+花叔做的设计 skill，中文原生，MIT 免费商用。整包 49MB 多为音乐和样张图片，所以不搬进本仓库，而是 Fork 到你账号下引用：
+
+- **你的 Fork**：https://github.com/Arlo511/huashu-design （上游 alchaincyf/huashu-design）
+- **里面有什么**：92 种带样张的风格——网页 20 + PPT 20 + 信息图 20 + App 12 + 中文与东亚 12 + 小红书 8，纯 CSS 无需生图
+- **安装**（装到你用的 Agent 里，一次即可）：
+  - 通用：`npx skills add alchaincyf/huashu-design`
+  - WorkBuddy：对话里直接说「帮我去 GitHub：https://github.com/alchaincyf/huashu-design 安装这个 skill 的最新版本」
+  - DeepSeek Harness：`dsh plugin --profile desktop add github:alchaincyf/huashu-design`（网页版把 desktop 换成 web）
+  - 装完自检：安装目录里要有 references/、assets/、scripts/、demos/ 子目录，只有 SKILL.md 说明 skills CLI 太旧，升级后重装
+- **怎么用**：开工前让 Agent 用它出方向——先六张缩略图，挑三版做成真实视觉，你看着选，选定再做完。就是你「先看预览图再定」的习惯，风格从 92 种里抽，不用你一点点描述
+- **同步上游更新**：打开你的 Fork 页面，点「Sync fork」即可，不用手动搬文件
+
 ## 数值化 UI 参数表（直接让 Agent 照这个做）
 
 | 项目 | 数值 | 说明 |
